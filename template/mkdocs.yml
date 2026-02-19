@@ -1,0 +1,16 @@
+site_name: <example>
+site_description: <example>
+
+nav:
+  - Lifecycle information: 'lifecycle.md'
+  - Business context: 'businesscontext.md'
+  - Providers: 'providers.md'
+  - C4 Model: 'c4.md'
+  - Internal data objects: 'dataobjects.md'
+  - Architecture decision records: 'adr.md'
+  - Attachments: 'attachments.md'
+    
+plugins:
+  - techdocs-core
+  - kroki:
+      ServerURL: https://backstage.domain.com/api/proxy/kroki
